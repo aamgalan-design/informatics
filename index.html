@@ -27,3 +27,28 @@
 </ul>
 <img src="https://wzwvcuvqaafpuhctllqw.supabase.co/storage/v1/object/public/trinket-assets/3d525f746a460066d0742b26e98d56b5fb20688a-6ab1aab9a324fbf53c708810.jpg" alt= "UFC logo">
 <h2>My Music</h2>
+<p>Here's a song I made in Strudel. Click play to listen.</p>
+<script src="https://unpkg.com/@strudel/embed@latest"></script>
+<strudel-repl>
+<!--
+const ratchet = register('ratchet', (pat) => pat.sometimes(ply(2)))
+
+setcpm(100/4)
+drums: s("<[bd ~ bd ~, ~ sd ~ sd, hh*8] [bd ~ bd bd, ~ sd ~ [sd sd], hh*16]>")
+  .gain(.6)
+  .mask("<0 0 1 1 1 1 1 1>")
+melody: note("<[c4 d4 e4 g4] [e4 d4 c4 ~] [d4 e4 g4 a4] [g4@3 ~] [a4 g4 e4 d4] [e4 d4 c4 d4] [e4 d4 c4 a3] [c4@3 ~]>")
+  .s("piano")
+  .room(.4)
+  .delay(.2)
+bass: n("<0 0 1 4 5 2 3 0>")
+  .scale("C2:major")
+  .s("gm_acoustic_bass")
+  .gain(.8)
+chords: chord("<C C Dm G Am Em F C>")
+  .voicing()
+  .s("gm_epiano1")
+  .lpf(sine.range(800, 3000).slow(16))
+  .gain(sine.range(.3, .5).slow(16))
+-->
+</strudel-repl>
