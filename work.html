@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Amgalanbaatar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <p class="site-title">Anand Amgalanbaatar | Portfolio</p>
+    <nav>
+      <a href="index.html">About Me</a>
+      <a href="work.html" class="current">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Work</h1>
+    <p>Here are three projects I made this semester: a generative art piece, a song in Strudel, and data visualizations in R.</p>
+
+    <!-- ========== GENERATIVE ART ========== -->
+    <h2>Generative Art</h2>
+    <section class="project">
+      <h3>Random Tile Grid</h3>
+      <iframe src="https://editor.p5js.org/anand67/full/9mA28zLU4" title="Generative art piece by Anand"></iframe>
+      <p class="caption">This piece is a 5 by 5 grid of tiles, where each tile is a square with two circles stacked inside it. Every color comes from one five-color palette, and the code picks a random starting color for each tile, so the pattern is different every time you reload. I learned how nested for loops can fill a whole canvas, and how using the % operator to shift through the palette keeps neighboring shapes from clashing.</p>
+      <a class="open-link" href="https://editor.p5js.org/anand67/sketches/9mA28zLU4" target="_blank">Open the art in a new tab</a>
+    </section>
+
+    <!-- ========== STRUDEL SONG ========== -->
+    <h2>Strudel Song</h2>
+    <section class="project">
+      <h3>C Major Groove</h3>
+      <p>Click play to listen.</p>
+      <strudel-repl>
+<!--
+const ratchet = register('ratchet', (pat) => pat.sometimes(ply(2)))
+
+setcpm(100/4)
+drums: s("<[bd ~ bd ~, ~ sd ~ sd, hh*8] [bd ~ bd bd, ~ sd ~ [sd sd], hh*16]>")
+.gain(.6)
+.mask("<0 0 1 1 1 1 1 1>")
+melody: note("<[c4 d4 e4 g4] [e4 d4 c4 ~] [d4 e4 g4 a4] [g4@3 ~] [a4 g4 e4 d4] [e4 d4 c4 d4] [e4 d4 c4 a3] [c4@3 ~]>")
+.s("piano")
+.room(.4)
+.delay(.2)
+bass: n("<0 0 1 4 5 2 3 0>")
+.scale("C2:major")
+.s("gm_acoustic_bass")
+.gain(.8)
+chords: chord("<C C Dm G Am Em F C>")
+.voicing()
+.s("gm_epiano1")
+.lpf(sine.range(800, 3000).slow(16))
+.gain(sine.range(.3, .5).slow(16))
+-->
+      </strudel-repl>
+      <p class="caption">This song layers four parts in C major: a piano melody, an acoustic bass line, electric piano chords, and a drum beat. The drums stay silent for the first two cycles and then kick in, which makes the song build instead of starting all at once. I also tried making the chords slowly open up and fade by tying the filter and volume to a sine wave, so the sound keeps changing even when the notes repeat.</p>
+      <a class="open-link" target="_blank" href="https://strudel.cc/#Y29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKc2V0Y3BtKDEwMC80KQpkcnVtczogcygiPFtiZCB%2BIGJkIH4sIH4gc2QgfiBzZCwgaGgqOF0gW2JkIH4gYmQgYmQsIH4gc2QgfiBbc2Qgc2RdLCBoaCoxNl0%2BIikKLmdhaW4oLjYpCi5tYXNrKCI8MCAwIDEgMSAxIDEgMSAxPiIpCm1lbG9keTogbm90ZSgiPFtjNCBkNCBlNCBnNF0gW2U0IGQ0IGM0IH5dIFtkNCBlNCBnNCBhNF0gW2c0QDMgfl0gW2E0IGc0IGU0IGQ0XSBbZTQgZDQgYzQgZDRdIFtlNCBkNCBjNCBhM10gW2M0QDMgfl0%2BIikKLnMoInBpYW5vIikKLnJvb20oLjQpCi5kZWxheSguMikKYmFzczogbigiPDAgMCAxIDQgNSAyIDMgMD4iKQouc2NhbGUoIkMyOm1ham9yIikKLnMoImdtX2Fjb3VzdGljX2Jhc3MiKQouZ2FpbiguOCkKY2hvcmRzOiBjaG9yZCgiPEMgQyBEbSBHIEFtIEVtIEYgQz4iKQoudm9pY2luZygpCi5zKCJnbV9lcGlhbm8xIikKLmxwZihzaW5lLnJhbmdlKDgwMCwgMzAwMCkuc2xvdygxNikpCi5nYWluKHNpbmUucmFuZ2UoLjMsIC41KS5zbG93KDE2KSk%3D">Open the song in Strudel</a>
+    </section>
+
+    <!-- ========== R DATA VISUALIZATIONS ========== -->
+    <h2>R Data Visualizations</h2>
+    <section class="project">
+      <h3>Avatar: The Last Airbender by the Numbers</h3>
+      <p class="caption">I used episode data from TVmaze to look at ratings and storylines across all 61 episodes of Avatar: The Last Airbender. The charts show how ratings are spread out, how they change over the series, and which names come up most in episode descriptions. What surprised me most was that Zuko shows up in more episode summaries than Katara or Sokka, even though he is not part of the main group for most of the show.</p>
+
+      <figure>
+        <img src="images/01_episode_ratings.png" alt="Orange histogram of Avatar episode ratings from TVmaze. Every episode scores between about 7.7 and 9.3. The tallest bar is 11 episodes rated around 8.2 to 8.3, and only a handful of episodes score above 9.0.">
+        <figcaption>Avatar Episodes Are Rated Consistently High: every episode lands between about 7.7 and 9.3, with most clustered around 8.3 to 8.7.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/02_ratings_over_time.png" alt="Blue line chart of episode rating by episode order, from episode 1 to 61. Ratings bounce between about 8.0 and 8.9 for most of the show, with spikes to 9.2 at episode 8 and 9.3 at episode 20. The lowest point is 7.7 at episode 57, followed by a jump to 9.0 through 9.3 for the final four episodes.">
+        <figcaption>Avatar Builds to a Huge Finale: ratings move up and down all series, then the last four episodes are among the highest rated in the show.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/03_summary_words.png" alt="Horizontal bar chart counting how many episode descriptions mention each term. Zuko has the most at 33, followed by Sokka at 26, Katara at 25, and Fire Nation at 22.">
+        <figcaption>Zuko Gets the Most Storyline Mentions: Zuko appears in 33 episode descriptions, more than Sokka, Katara, or the Fire Nation.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ========== REFLECTION ========== -->
+    <h2>Reflection</h2>
+    <p>The biggest connection I see between these projects is that all three start as code and end as something you can see or hear. In p5.js I wrote loops that turned into a picture, in Strudel I wrote patterns that turned into a song, and in R I wrote a few lines that turned a dataset into charts that tell a story. The skill I built most this semester was breaking a big idea into small steps a computer can follow, then adjusting one piece at a time until the result looked or sounded right. As a finance and accounting student, I want to keep going with R and use data visualization on financial data, since a good chart can explain numbers much faster than a spreadsheet.</p>
+  </main>
+
+  <footer>
+    <p>Anand Amgalanbaatar | Informatics Final Portfolio</p>
+  </footer>
+
+  <!-- Strudel embed script -->
+  <script src="https://unpkg.com/@strudel/embed@latest"></script>
+
+</body>
+</html>

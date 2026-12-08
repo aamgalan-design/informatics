@@ -1,54 +1,51 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My About Me Page</title>
-    <link rel ="stylesheet" href="style.css"
-  </head>
-  <body>
-    <!-- finance, DC -->
-  </body>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anand Amgalanbaatar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <p class="site-title">Anand Amgalanbaatar | Portfolio</p>
+    <nav>
+      <a href="index.html" class="current">About Me</a>
+      <a href="work.html">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About Me!</h1>
+    <p>What's up guys, my name is Anand. I'm a freshman at the Kelley School of Business majoring in Finance and Accounting. I'm from Northern Virginia, really close to DC, like 15 to 20 minutes away.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>
+        I like to watch UFC.
+        <p>I watch almost every Saturday when there's an event. My favorite fighters are Charles Oliveira and Ilia Topuria. Check out the next UFC events here: <a href="https://www.ufc.com/events">UFC Events</a></p>
+      </li>
+      <li>I like to train Brazilian Jiu Jitsu and go to the gym. I'm in the school BJJ club, where we compete against other schools. In November we went to Purdue to compete.</li>
+    </ul>
+
+    <h2>Fun Facts</h2>
+    <ul>
+      <li>I was born in Mongolia.</li>
+      <li>I can wiggle my ears.</li>
+      <li>I can roll my tongue into shapes.</li>
+    </ul>
+
+    <img src="https://wzwvcuvqaafpuhctllqw.supabase.co/storage/v1/object/public/trinket-assets/3d525f746a460066d0742b26e98d56b5fb20688a-6ab1aab9a324fbf53c708810.jpg" alt="UFC logo">
+
+    <h2>See My Work</h2>
+    <p>Check out the generative art, music, and data visualizations I made this semester.</p>
+    <a class="button" href="work.html">Go to My Work</a>
+  </main>
+
+  <footer>
+    <p>Anand Amgalanbaatar | Informatics Final Portfolio</p>
+  </footer>
+
+</body>
 </html>
-<h1> About Me!</h1>
-<p> What's up guys my name is Anand and I am a finance major and I am a freshman. I am from Northern Virginia so really close to DC like 15 to 20 min away.</p>
-
-<h4>My hobbies</h4>
-<ul>
-  <li>I like to watch UFC</li>
-  <p> I really like to watch UFC and watch them almost every Saturday when it happens. My favorite fighter is Charles Oliveira and Ilia Topuria. Let's look at the next UFC events:
-  <a href="https://www.ufc.com/events">Ufc Events</a>
-  <li> I like to go to the gym</li>
-  <li>I like to train Brazilian Jiu Jitsu and I am in in the school BJJ club where we compete against other schools. In November we went to Purdue to compete.</li> 
-</ul>
-<h4>Fun fact</h4>
-<ul>
-  <li>I was born in Mongolia</li>
-  <li>I can wiggle my ears</li>
-  <li>Make shape with my tongue</li>
-</ul>
-<img src="https://wzwvcuvqaafpuhctllqw.supabase.co/storage/v1/object/public/trinket-assets/3d525f746a460066d0742b26e98d56b5fb20688a-6ab1aab9a324fbf53c708810.jpg" alt= "UFC logo">
-<h2>My Music</h2>
-<p>Here's a song I made in Strudel. Click play to listen.</p>
-<script src="https://unpkg.com/@strudel/embed@latest"></script>
-<strudel-repl>
-<!--
-const ratchet = register('ratchet', (pat) => pat.sometimes(ply(2)))
-
-setcpm(100/4)
-drums: s("<[bd ~ bd ~, ~ sd ~ sd, hh*8] [bd ~ bd bd, ~ sd ~ [sd sd], hh*16]>")
-  .gain(.6)
-  .mask("<0 0 1 1 1 1 1 1>")
-melody: note("<[c4 d4 e4 g4] [e4 d4 c4 ~] [d4 e4 g4 a4] [g4@3 ~] [a4 g4 e4 d4] [e4 d4 c4 d4] [e4 d4 c4 a3] [c4@3 ~]>")
-  .s("piano")
-  .room(.4)
-  .delay(.2)
-bass: n("<0 0 1 4 5 2 3 0>")
-  .scale("C2:major")
-  .s("gm_acoustic_bass")
-  .gain(.8)
-chords: chord("<C C Dm G Am Em F C>")
-  .voicing()
-  .s("gm_epiano1")
-  .lpf(sine.range(800, 3000).slow(16))
-  .gain(sine.range(.3, .5).slow(16))
--->
-</strudel-repl>

@@ -1,0 +1,160 @@
+/* Shared stylesheet for index.html and work.html */
+
+:root {
+  --bg: #f6f4ef;
+  --card: #ffffff;
+  --ink: #1f2430;
+  --muted: #5b6270;
+  --accent: #990000;   /* IU crimson */
+  --line: #e2ded5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Header and navigation */
+header {
+  background: var(--ink);
+  color: #fff;
+  padding: 28px 20px 20px;
+  text-align: center;
+}
+
+header .site-title {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+}
+
+nav {
+  margin-top: 12px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 12px;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.current {
+  border-bottom-color: var(--accent);
+}
+
+/* Main layout */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 30px 20px 50px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-top: 0;
+}
+
+h2 {
+  color: var(--accent);
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 6px;
+  margin-top: 40px;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* Project cards */
+.project {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px;
+  margin: 24px 0;
+}
+
+.project h3 {
+  margin-top: 0;
+}
+
+.caption {
+  color: var(--muted);
+}
+
+.open-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* Embeds */
+iframe {
+  width: 100%;
+  height: 450px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+strudel-repl {
+  display: block;
+  margin: 10px 0;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+figure {
+  margin: 20px 0;
+}
+
+figcaption {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 6px;
+}
+
+/* Call-to-action link on About Me */
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 20px;
+  border-top: 1px solid var(--line);
+}
